@@ -1,0 +1,30 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Data Files (Avoid committing 95MB raw dataset & processed parquet zone)
+data/raw/
+data/processed/
+
+# Portable Infrastructure (Avoid committing Postgres cluster & JRE/Hadoop binaries)
+postgres/
+hadoop/
+
+# Reports (keep reports/ directory but ignore specific logs if needed, or commit them)
+# reports/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and System Files
+.vscode/
+.idea/
+.gemini/
+.DS_Store
+Thumbs.db

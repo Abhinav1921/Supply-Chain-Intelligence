@@ -1,0 +1,148 @@
+/* Premium Custom CSS for Streamlit Dashboard */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Global Style Overrides */
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    background-color: #0b0f19 !important;
+    background-image: radial-gradient(circle at 10% 20%, rgba(31, 38, 57, 0.4) 0%, rgba(11, 15, 25, 0.9) 90%) !important;
+    color: #f7fafc !important;
+}
+
+/* Sidebar Custom Styling */
+[data-testid="stSidebar"] {
+    background-color: #0d1321 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Custom Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Segoe UI', sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    color: #ffffff !important;
+}
+
+/* Glassmorphism Metric Cards */
+.metric-container {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.metric-card {
+    background: rgba(17, 24, 39, 0.6) !important;
+    backdrop-filter: blur(12px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(12px) saturate(180%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    flex: 1;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px) !important;
+    border-color: rgba(99, 102, 241, 0.4) !important; /* Premium Indigo Glow */
+    box-shadow: 0 12px 40px 0 rgba(99, 102, 241, 0.15) !important;
+}
+
+.metric-title {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #9ca3af !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+}
+
+.metric-value {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    margin-top: 6px !important;
+    margin-bottom: 4px !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.metric-trend {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.trend-up {
+    color: #10b981 !important; /* Emerald green */
+}
+
+.trend-down {
+    color: #ef4444 !important; /* Crimson red */
+}
+
+.trend-neutral {
+    color: #6b7280 !important;
+}
+
+/* Custom Containers for Plotly Charts */
+.chart-container {
+    background: rgba(17, 24, 39, 0.45) !important;
+    backdrop-filter: blur(8px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    margin-bottom: 24px !important;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Data Governance Report Panel */
+.gov-card {
+    border-left: 4px solid #6366f1 !important;
+}
+
+.gov-score-circle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(99,102,241,0.15) 0%, rgba(99,102,241,0.02) 100%) !important;
+    border: 3px solid #6366f1 !important;
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.2) !important;
+    margin: 0 auto 16px auto;
+}
+
+.gov-score-value {
+    font-size: 36px !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.gov-score-label {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: #9ca3af !important;
+    text-transform: uppercase;
+}
+
+/* Tooltip and dropdown styling overrides */
+div[data-baseweb="select"] {
+    background-color: rgba(17, 24, 39, 0.8) !important;
+    border-radius: 8px !important;
+}
+
+div[role="listbox"] {
+    background-color: #0d1321 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Adjust Streamlit default margin padding */
+.block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+}

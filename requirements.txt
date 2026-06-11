@@ -1,0 +1,9 @@
+pyspark
+psycopg2-binary
+sqlalchemy
+streamlit
+plotly
+pandas
+numpy
+matplotlib
+seaborn
